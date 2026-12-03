@@ -1,10 +1,10 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
 
-Name: MADHANRAJ P
+### Name: MADHANRAJ P
 
-Reg no: 212223220052
+### Reg no: 212223220052
 
-DATE:03:12:2026
+### Date:03:12:2026
 # Algorithm or Steps Involved:
 <ol>
   <li>Define the initial state</li>
